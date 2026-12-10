@@ -53,6 +53,7 @@ make_link urlscan .config/urlscan
 make_link gitconfig .gitconfig
 make_link mimeapps.list .config/mimeapps.list
 make_link ripgreprc .config/ripgreprc
+make_link kitty.conf .config/kitty/kitty.conf
 
 if [ "$(uname)" == "Darwin" ]; then
     make_link mailcap.macos .mailcap
