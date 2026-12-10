@@ -205,7 +205,7 @@ if [[ $- == *i* ]]; then
     __prompt_command() {
         local EXIT="$?";
 
-        local PROMPT_COLOUR="\[\033[01;35m\]"
+        local PROMPT_COLOUR="\[\033[01;95m\]"
         local NORMAL_COLOUR="\[\033[01;0m\]"
         local ERROR_COLOUR="\[\033[01;31m\]"
         local GIT_COLOUR="\[\033[01;32m\]"
